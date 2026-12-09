@@ -1,0 +1,8 @@
+# igual ao .gitignore, mas manda o .env para o build do APK
+node_modules/
+.expo/
+dist/
+web-build/
+*.apk
+*.aab
+.DS_Store
