@@ -6,6 +6,8 @@ Outros moradores também podem confirmar um relato tocando em "Também acontece 
 
 Projeto final da disciplina de PSA II, feito em React Native com Expo e Firebase.
 
+Integrantes: Douglas, Everton e Larissa.
+
 ## ODS 6
 
 O projeto se relaciona com o Objetivo de Desenvolvimento Sustentável 6 da ONU, Água Potável e Saneamento. Quanto antes um vazamento ou uma falta de água é avisado, menos água se perde.
